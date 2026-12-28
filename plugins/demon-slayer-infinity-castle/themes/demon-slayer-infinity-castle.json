@@ -1,0 +1,57 @@
+{
+  "id": "demon-slayer-infinity-castle",
+  "label": "Demon Slayer: Infinity Castle",
+  "mode": "dark",
+  "seeds": {
+    "background": "#18141A",
+    "foreground": "#ECE2D0",
+    "primary": "#D9A441",
+    "primaryForeground": "#18120C",
+    "codeForeground": "#C7B2E8",
+    "sidebar": "#120F14",
+    "card": "#231C22",
+    "homeGlow": "#D9A44124",
+    "border": "#A8928226",
+    "cardBorder": "#A8928233",
+    "link": "#C7B2E8",
+    "success": "#7BC4A4",
+    "warning": "#E8B05C",
+    "error": "#E06666",
+    "sidebarStrong": "#0D0A0F",
+    "cardStrong": "#2C232A",
+    "borderStrong": "#A892824D",
+    "cardBorderStrong": "#A8928259"
+  },
+  "syntax": {
+    "comment": "#8E7E84",
+    "punctuation": "#BFAFAF",
+    "property": "#C7B2E8",
+    "deleted": "#E06666",
+    "inserted": "#7BC4A4",
+    "tag": "#D9A441",
+    "constant": "#E8B05C",
+    "number": "#E89A68",
+    "string": "#9CC9B0",
+    "attrName": "#D4A5D9",
+    "builtin": "#82BFC2",
+    "operator": "#D6C5B2",
+    "variable": "#ECE2D0",
+    "attrValue": "#9CC9B0",
+    "keyword": "#E07B88",
+    "function": "#D9A441",
+    "className": "#C7B2E8",
+    "regex": "#E8B05C"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home.webp",
+      "rendering": "pixelated",
+      "opacity": 0.45
+    },
+    "chat": {
+      "src": "assets/chat.webp",
+      "rendering": "pixelated",
+      "opacity": 0.22
+    }
+  }
+}

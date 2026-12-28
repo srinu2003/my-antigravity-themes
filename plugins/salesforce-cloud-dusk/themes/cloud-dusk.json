@@ -1,0 +1,57 @@
+{
+  "id": "salesforce-cloud-dusk",
+  "label": "Salesforce Cloud Dusk",
+  "mode": "dark",
+  "seeds": {
+    "background": "#161A24",
+    "foreground": "#EAE0D0",
+    "primary": "#6BAED0",
+    "primaryForeground": "#11161F",
+    "codeForeground": "#F2CFA0",
+    "sidebar": "#12151E",
+    "card": "#1F2533",
+    "homeGlow": "#6BAED022",
+    "border": "#9AA8C426",
+    "cardBorder": "#9AA8C433",
+    "link": "#82C2E2",
+    "success": "#86C79F",
+    "warning": "#E8BA7A",
+    "error": "#E58C8C",
+    "sidebarStrong": "#0E1118",
+    "cardStrong": "#252C3D",
+    "borderStrong": "#9AA8C44D",
+    "cardBorderStrong": "#9AA8C459"
+  },
+  "syntax": {
+    "comment": "#8B96AC",
+    "punctuation": "#B6BFC9",
+    "property": "#8AC6E3",
+    "deleted": "#E58C8C",
+    "inserted": "#86C79F",
+    "tag": "#7EB9D8",
+    "constant": "#E8BA7A",
+    "number": "#F0B98C",
+    "string": "#A8D4B0",
+    "attrName": "#D6B7E2",
+    "builtin": "#75B9D6",
+    "operator": "#D6C5B2",
+    "variable": "#EAE0D0",
+    "attrValue": "#A8D4B0",
+    "keyword": "#D9A4C4",
+    "function": "#82C2E2",
+    "className": "#F2CFA0",
+    "regex": "#E8BA7A"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/cloud-dusk.jpg",
+      "rendering": "auto",
+      "opacity": 0.28
+    },
+    "chat": {
+      "src": "assets/cloud-dusk.jpg",
+      "rendering": "auto",
+      "opacity": 0.14
+    }
+  }
+}

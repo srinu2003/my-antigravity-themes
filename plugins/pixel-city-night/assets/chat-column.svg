@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="bgMain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131521"/>
+      <stop offset="16%" stop-color="#1a1d2b"/>
+      <stop offset="50%" stop-color="#1d202f"/>
+      <stop offset="82%" stop-color="#1b1e2d"/>
+      <stop offset="94%" stop-color="#1e2234"/>
+      <stop offset="100%" stop-color="#151826"/>
+    </linearGradient>
+    <linearGradient id="topVignette" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d0f18" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#141724" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1a1d2b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bottomMist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22263a" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#23283d" stop-opacity="0.34"/>
+      <stop offset="82%" stop-color="#202538" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#141724" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="leftHaze" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f111b" stop-opacity="0.82"/>
+      <stop offset="42%" stop-color="#151826" stop-opacity="0.45"/>
+      <stop offset="78%" stop-color="#1c2032" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#1d202f" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightHaze" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#0f111b" stop-opacity="0.82"/>
+      <stop offset="42%" stop-color="#151826" stop-opacity="0.45"/>
+      <stop offset="78%" stop-color="#1c2032" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#1d202f" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="ditherDark" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="4" height="4" fill="#0d0f18" fill-opacity="0.28" shape-rendering="crispEdges"/>
+      <rect x="4" y="4" width="4" height="4" fill="#0d0f18" fill-opacity="0.28" shape-rendering="crispEdges"/>
+    </pattern>
+    <pattern id="ditherLight" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="4" height="4" fill="#2a3048" fill-opacity="0.22" shape-rendering="crispEdges"/>
+      <rect x="4" y="4" width="4" height="4" fill="#2a3048" fill-opacity="0.22" shape-rendering="crispEdges"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="1600" fill="url(#bgMain)"/>
+
+  <svg x="0" y="0" width="160" height="100%" viewBox="0 0 160 1600" preserveAspectRatio="xMinYMid slice">
+    <rect x="0" y="0" width="160" height="1600" fill="url(#leftHaze)"/>
+    <rect x="0" y="64" width="64" height="1472" fill="url(#ditherDark)" shape-rendering="crispEdges"/>
+    <g shape-rendering="crispEdges">
+      <rect x="0" y="440" width="24" height="420" fill="#131623"/>
+      <rect x="24" y="464" width="16" height="396" fill="#151826"/>
+      <rect x="0" y="960" width="28" height="380" fill="#121521"/>
+      <rect x="28" y="1016" width="12" height="324" fill="#151826"/>
+      <rect x="16" y="148" width="4" height="4" fill="#5b6178" fill-opacity="0.55"/>
+      <rect x="24" y="216" width="4" height="4" fill="#70768f" fill-opacity="0.48"/>
+      <rect x="20" y="496" width="4" height="8" fill="#a88454" fill-opacity="0.82"/>
+      <rect x="32" y="496" width="4" height="8" fill="#8c6c43" fill-opacity="0.72"/>
+      <rect x="24" y="804" width="4" height="8" fill="#9e7b4e" fill-opacity="0.75"/>
+      <rect x="32" y="804" width="4" height="8" fill="#7a5e3b" fill-opacity="0.65"/>
+      <rect x="24" y="1104" width="4" height="8" fill="#a38052" fill-opacity="0.78"/>
+      <rect x="24" y="1120" width="4" height="6" fill="#7d603d" fill-opacity="0.62"/>
+      <rect x="12" y="1248" width="4" height="6" fill="#6e5536" fill-opacity="0.5"/>
+    </g>
+  </svg>
+
+  <svg x="1040" y="0" width="160" height="100%" viewBox="0 0 160 1600" preserveAspectRatio="xMaxYMid slice">
+    <rect x="0" y="0" width="160" height="1600" fill="url(#rightHaze)"/>
+    <rect x="96" y="64" width="64" height="1472" fill="url(#ditherDark)" shape-rendering="crispEdges"/>
+    <g shape-rendering="crispEdges">
+      <rect x="136" y="512" width="24" height="440" fill="#131623"/>
+      <rect x="120" y="560" width="16" height="392" fill="#151826"/>
+      <rect x="132" y="968" width="28" height="372" fill="#121521"/>
+      <rect x="120" y="1024" width="12" height="316" fill="#151826"/>
+      <rect x="136" y="144" width="4" height="4" fill="#666c85" fill-opacity="0.52"/>
+      <rect x="128" y="664" width="4" height="8" fill="#a38052" fill-opacity="0.78"/>
+      <rect x="140" y="724" width="4" height="8" fill="#917047" fill-opacity="0.72"/>
+      <rect x="128" y="996" width="4" height="8" fill="#ab8757" fill-opacity="0.8"/>
+      <rect x="132" y="1172" width="4" height="8" fill="#876842" fill-opacity="0.68"/>
+      <rect x="144" y="1264" width="4" height="6" fill="#6e5536" fill-opacity="0.48"/>
+    </g>
+  </svg>
+
+  <svg x="0" y="0" width="100%" height="260" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMin meet">
+    <rect x="0" y="0" width="1200" height="220" fill="url(#topVignette)"/>
+    <rect x="64" y="72" width="1072" height="48" fill="url(#ditherDark)" shape-rendering="crispEdges"/>
+    <g shape-rendering="crispEdges">
+      <rect x="368" y="28" width="8" height="4" fill="#82807a"/>
+      <rect x="364" y="32" width="8" height="4" fill="#9c988d"/>
+      <rect x="360" y="36" width="8" height="4" fill="#aba698"/>
+      <rect x="356" y="40" width="8" height="12" fill="#b3ae9e"/>
+      <rect x="360" y="52" width="8" height="4" fill="#a8a395"/>
+      <rect x="364" y="56" width="12" height="4" fill="#9c978a"/>
+      <rect x="368" y="60" width="16" height="4" fill="#8c887d"/>
+      <rect x="376" y="56" width="12" height="4" fill="#706e69"/>
+      <rect x="384" y="52" width="8" height="4" fill="#5c5c5e"/>
+      <rect x="364" y="40" width="4" height="12" fill="#73716c"/>
+      <rect x="368" y="36" width="4" height="4" fill="#5e5f63"/>
+
+      <rect x="44" y="40" width="4" height="4" fill="#5e647d" fill-opacity="0.6"/>
+      <rect x="160" y="48" width="4" height="4" fill="#787e96" fill-opacity="0.7"/>
+      <rect x="252" y="24" width="4" height="4" fill="#545a70" fill-opacity="0.5"/>
+      <rect x="468" y="36" width="4" height="4" fill="#636980" fill-opacity="0.55"/>
+      <rect x="540" y="60" width="4" height="4" fill="#50566b" fill-opacity="0.48"/>
+      <rect x="656" y="44" width="4" height="4" fill="#6d738c" fill-opacity="0.62"/>
+      <rect x="680" y="16" width="4" height="4" fill="#8288a1" fill-opacity="0.72"/>
+      <rect x="784" y="48" width="4" height="4" fill="#595f75" fill-opacity="0.52"/>
+      <rect x="852" y="28" width="4" height="4" fill="#686e87" fill-opacity="0.58"/>
+      <rect x="928" y="36" width="4" height="4" fill="#50566b" fill-opacity="0.48"/>
+      <rect x="1064" y="44" width="4" height="4" fill="#70768f" fill-opacity="0.64"/>
+      <rect x="1148" y="24" width="4" height="4" fill="#5c6278" fill-opacity="0.54"/>
+    </g>
+  </svg>
+
+  <svg x="0" y="1300" width="100%" height="300" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice">
+    <rect x="0" y="0" width="1200" height="300" fill="url(#bottomMist)"/>
+    <rect x="64" y="180" width="1072" height="56" fill="url(#ditherLight)" shape-rendering="crispEdges"/>
+
+    <g fill="#191d2c" shape-rendering="crispEdges">
+      <rect x="0" y="212" width="144" height="88"/>
+      <rect x="144" y="228" width="108" height="72"/>
+      <rect x="252" y="240" width="84" height="60"/>
+      <rect x="336" y="252" width="120" height="48"/>
+      <rect x="456" y="232" width="136" height="68"/>
+      <rect x="592" y="256" width="96" height="44"/>
+      <rect x="688" y="236" width="124" height="64"/>
+      <rect x="812" y="252" width="108" height="48"/>
+      <rect x="920" y="228" width="116" height="72"/>
+      <rect x="1036" y="208" width="164" height="92"/>
+
+      <rect x="356" y="216" width="32" height="28"/>
+      <rect x="360" y="212" width="24" height="4"/>
+      <rect x="368" y="208" width="8" height="4"/>
+      <rect x="356" y="244" width="4" height="24"/>
+      <rect x="384" y="244" width="4" height="24"/>
+      <rect x="360" y="252" width="24" height="4"/>
+      <rect x="364" y="248" width="4" height="16"/>
+      <rect x="376" y="248" width="4" height="16"/>
+
+      <rect x="860" y="204" width="36" height="32"/>
+      <rect x="864" y="200" width="28" height="4"/>
+      <rect x="872" y="196" width="12" height="4"/>
+      <rect x="860" y="236" width="4" height="28"/>
+      <rect x="892" y="236" width="4" height="28"/>
+      <rect x="864" y="248" width="28" height="4"/>
+      <rect x="868" y="240" width="4" height="20"/>
+      <rect x="884" y="240" width="4" height="20"/>
+
+      <rect x="268" y="216" width="4" height="24"/>
+      <rect x="260" y="220" width="20" height="4"/>
+      <rect x="264" y="228" width="12" height="4"/>
+      <rect x="468" y="212" width="4" height="20"/>
+      <rect x="464" y="216" width="12" height="4"/>
+      <rect x="1088" y="188" width="4" height="20"/>
+      <rect x="1140" y="192" width="12" height="16"/>
+    </g>
+
+    <g fill="#0e101a" shape-rendering="crispEdges">
+      <rect x="0" y="200" width="168" height="100"/>
+      <rect x="52" y="188" width="24" height="12"/>
+      <rect x="88" y="188" width="24" height="12"/>
+      <rect x="168" y="244" width="120" height="56"/>
+      <rect x="184" y="236" width="24" height="8"/>
+      <rect x="288" y="276" width="124" height="24"/>
+      <rect x="412" y="264" width="176" height="36"/>
+      <rect x="424" y="256" width="36" height="8"/>
+      <rect x="496" y="252" width="32" height="12"/>
+      <rect x="588" y="280" width="64" height="20"/>
+      <rect x="652" y="268" width="152" height="32"/>
+      <rect x="688" y="256" width="28" height="12"/>
+      <rect x="752" y="248" width="52" height="20"/>
+      <rect x="804" y="272" width="44" height="28"/>
+      <rect x="848" y="280" width="76" height="20"/>
+      <rect x="924" y="264" width="72" height="36"/>
+      <rect x="996" y="220" width="204" height="80"/>
+      <rect x="1072" y="196" width="72" height="24"/>
+      <rect x="1088" y="184" width="4" height="12"/>
+      <rect x="1124" y="188" width="4" height="8"/>
+      <rect x="252" y="220" width="4" height="24"/>
+      <rect x="244" y="224" width="20" height="4"/>
+      <rect x="248" y="232" width="12" height="4"/>
+      <rect x="456" y="236" width="4" height="20"/>
+      <rect x="448" y="240" width="20" height="4"/>
+    </g>
+
+    <g shape-rendering="crispEdges">
+      <rect x="36" y="228" width="4" height="6" fill="#7a5e3b" fill-opacity="0.52"/>
+      <rect x="48" y="228" width="4" height="6" fill="#9c794d" fill-opacity="0.62"/>
+      <rect x="120" y="252" width="4" height="6" fill="#6e5436" fill-opacity="0.45"/>
+      <rect x="212" y="264" width="4" height="6" fill="#8a6b44" fill-opacity="0.54"/>
+      <rect x="468" y="276" width="4" height="6" fill="#7d603d" fill-opacity="0.5"/>
+      <rect x="524" y="276" width="4" height="6" fill="#9e7b4e" fill-opacity="0.58"/>
+      <rect x="768" y="264" width="4" height="6" fill="#826440" fill-opacity="0.52"/>
+      <rect x="1032" y="244" width="4" height="6" fill="#96744a" fill-opacity="0.58"/>
+      <rect x="1044" y="244" width="4" height="6" fill="#735838" fill-opacity="0.48"/>
+      <rect x="1116" y="256" width="4" height="6" fill="#8f6e46" fill-opacity="0.55"/>
+    </g>
+  </svg>
+</svg>

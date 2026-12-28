@@ -1,0 +1,57 @@
+{
+  "id": "pixel-city-night",
+  "label": "Pixel City Night",
+  "mode": "dark",
+  "seeds": {
+    "background": "#151824",
+    "foreground": "#E5DDD0",
+    "primary": "#D99B52",
+    "primaryForeground": "#14161F",
+    "codeForeground": "#F0CFA0",
+    "sidebar": "#10131D",
+    "card": "#1D2131",
+    "homeGlow": "#D99B5220",
+    "border": "#8E99B826",
+    "cardBorder": "#8E99B833",
+    "link": "#8BBCE0",
+    "success": "#85C29B",
+    "warning": "#E8B772",
+    "error": "#E08989",
+    "sidebarStrong": "#0C0E16",
+    "cardStrong": "#24293C",
+    "borderStrong": "#8E99B84D",
+    "cardBorderStrong": "#8E99B859"
+  },
+  "syntax": {
+    "comment": "#848DA6",
+    "punctuation": "#B3BBCF",
+    "property": "#8BBCE0",
+    "deleted": "#E08989",
+    "inserted": "#85C29B",
+    "tag": "#E0A86E",
+    "constant": "#E8B772",
+    "number": "#F0B482",
+    "string": "#9FD0A8",
+    "attrName": "#CFAFE0",
+    "builtin": "#7EB4D9",
+    "operator": "#D6C4AD",
+    "variable": "#E5DDD0",
+    "attrValue": "#9FD0A8",
+    "keyword": "#D69EC2",
+    "function": "#8BBCE0",
+    "className": "#F0CFA0",
+    "regex": "#E8B772"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home.webp",
+      "rendering": "pixelated",
+      "opacity": 0.45
+    },
+    "chat": {
+      "src": "assets/night_cityscape.webp",
+      "rendering": "pixelated",
+      "opacity": 0.22
+    }
+  }
+}

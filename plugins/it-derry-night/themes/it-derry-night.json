@@ -1,0 +1,57 @@
+{
+  "id": "it-derry-night",
+  "label": "IT: Derry Night",
+  "mode": "dark",
+  "seeds": {
+    "background": "#12141A",
+    "foreground": "#DFD8D2",
+    "primary": "#D92B2B",
+    "primaryForeground": "#FAF5F3",
+    "codeForeground": "#E6954C",
+    "sidebar": "#0D0F14",
+    "card": "#1A1D26",
+    "homeGlow": "#D92B2B2E",
+    "border": "#8F858526",
+    "cardBorder": "#8F858533",
+    "link": "#E86B6B",
+    "success": "#7CA88A",
+    "warning": "#E6954C",
+    "error": "#F05656",
+    "sidebarStrong": "#090A0E",
+    "cardStrong": "#212530",
+    "borderStrong": "#8F85854D",
+    "cardBorderStrong": "#8F858559"
+  },
+  "syntax": {
+    "comment": "#7D7B85",
+    "punctuation": "#ADA8AD",
+    "property": "#E07575",
+    "deleted": "#F05656",
+    "inserted": "#7CA88A",
+    "tag": "#D92B2B",
+    "constant": "#E6954C",
+    "number": "#E8A66B",
+    "string": "#A89B8C",
+    "attrName": "#D48888",
+    "builtin": "#C96A6A",
+    "operator": "#C9BEB8",
+    "variable": "#DFD8D2",
+    "attrValue": "#A89B8C",
+    "keyword": "#E85C5C",
+    "function": "#E6954C",
+    "className": "#E8B87D",
+    "regex": "#E6954C"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home.webp",
+      "rendering": "pixelated",
+      "opacity": 0.65
+    },
+    "chat": {
+      "src": "assets/chat.webp",
+      "rendering": "pixelated",
+      "opacity": 0.32
+    }
+  }
+}
