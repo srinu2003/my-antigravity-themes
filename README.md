@@ -14,10 +14,16 @@ A collection of custom **Google Antigravity** UI theme plugins with custom palet
 | <img src="plugins/salesforce-cloud-dusk/assets/logo.png" width="40" /> | **Salesforce Cloud Dusk** | Dark | Dusk twilight slate-navy with warm cloud-cream text and soft Salesforce sky-blue accents. |
 
 ## Install
+### Ask Antigravity to Install (Easiest)
 
-Copy any (or all) folders from `plugins/` into your global Antigravity plugins directory:
+Paste this prompt into Antigravity:
+
+```txt
+Install the themes from https://github.com/srinu2003/my-antigravity-themes and let me choose which themes to install.
+```
 
 ### Windows (PowerShell)
+Copy any (or all) folders from `plugins/` into your global Antigravity plugins directory:
 ```powershell
 git clone https://github.com/srinu2003/my-antigravity-themes.git
 Copy-Item -Path .\my-antigravity-themes\plugins\* -Destination "$env:USERPROFILE\.gemini\config\plugins\" -Recurse -Force
